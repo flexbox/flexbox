@@ -5,7 +5,6 @@ I help companies ship **universal native apps for Android, iOS, and the web** wi
 ### Few things I'm working on
 
 - [weshipit.today](https://github.com/flexbox/weshipit.today/) - our open sourced company website.
-- [Expo Migration](https://weshipit.today/react-native-migration) - we help companies migrate to Expo with confidence.
 - [React Native Bootcamp](https://github.com/flexbox/react-native-bootcamp) - a 1 week bootcamp for learning React Native.
 - [Talks](https://davidl.fr/talks) - All my speaking engagements.
 
